@@ -4,9 +4,9 @@ Here is the list of potential features:
 
 -post your stats on social media  
 -buddy system compete with friends  
--alert your friends to slap you or call you
--block notifications
--lower bandwidth, block videos, images, color
+-alert your friends to slap you or call you  
+-block notifications  
+-lower bandwidth, block videos, images, color  
 -pop ups, alert, redirects
 -asks you how much time you want to spend
 -tells you what else you could do
