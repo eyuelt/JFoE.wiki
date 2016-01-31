@@ -1,9 +1,9 @@
-Welcome to the JFoE wiki!
+Welcome to the JFoE wiki!  
 
-Here is the list of potential features: 
+Here is the list of potential features:   
 
--post your stats on social media
--buddy system compete with friends
+-post your stats on social media  
+-buddy system compete with friends  
 -alert your friends to slap you or call you
 -block notifications
 -lower bandwidth, block videos, images, color
